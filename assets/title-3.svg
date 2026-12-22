@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="1000" height="120" role="img" aria-label="The Arcana"><defs>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4" result="b"/>
+ <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="softglow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2" result="b"/>
+ <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="ghostgrad" x1="0" x2="1"><stop offset="0" stop-color="#9fd8ff"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#9fd8ff"/></linearGradient>
+<linearGradient id="goldgrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a6a2e"/><stop offset=".5" stop-color="#f6e3a8"/><stop offset="1" stop-color="#8a6a2e"/></linearGradient><style>
+.spin{transform-box:fill-box;transform-origin:center;animation:spin linear infinite}
+.rspin{transform-box:fill-box;transform-origin:center;animation:spin linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.pulse{animation:pulse 3s ease-in-out infinite alternate}@keyframes pulse{from{opacity:.55}to{opacity:1}}
+.tw{animation:tw ease-in-out infinite alternate}@keyframes tw{from{opacity:.1}to{opacity:1}}
+</style></defs>
+<text x="500" y="26" text-anchor="middle" font-family="'Cinzel','Trajan Pro','Palatino Linotype','Book Antiqua',Palatino,Georgia,serif" font-size="12" letter-spacing="8" fill="#e3c27a" opacity=".8">— III —</text>
+<text x="500" y="70" text-anchor="middle" font-family="'Cinzel','Trajan Pro','Palatino Linotype','Book Antiqua',Palatino,Georgia,serif" font-size="34" font-weight="700" letter-spacing="7" fill="url(#ghostgrad)" filter="url(#softglow)">THE ARCANA</text>
+<text x="500" y="100" text-anchor="middle" font-family="'Cormorant Garamond','Palatino Linotype','Book Antiqua',Palatino,Georgia,serif" font-style="italic" font-size="18" fill="#7d86a8">draw a card, open a project</text>
+<line x1="60" y1="60" x2="330" y2="60" stroke="#9fd8ff" stroke-opacity=".35"/>
+<line x1="670" y1="60" x2="940" y2="60" stroke="#9fd8ff" stroke-opacity=".35"/>
+<circle cx="60" cy="60" r="3" fill="#9fd8ff" class="pulse"/><circle cx="940" cy="60" r="3" fill="#9fd8ff" class="pulse"/></svg>
