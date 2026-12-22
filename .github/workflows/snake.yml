@@ -21,7 +21,7 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-            dist/github-contribution-grid-snake-spectral.svg?palette=github-dark&color_snake=#9fd8ff&color_dots=#12101f,#2a1d4d,#4b3a8f,#7aa8e0,#cfeaff
+            dist/github-contribution-grid-snake-deco.svg?palette=github-dark&color_snake=#e6cf8f&color_dots=#151517,#3a2e1c,#7a5c1c,#c9a54a,#f4ead2
 
       - name: Push output to the "output" branch
         uses: crazy-max/ghaction-github-pages@v4

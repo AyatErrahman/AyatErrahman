@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Fin: thank you for attending"><defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+ <stop offset="0" stop-color="#8a6b25"/><stop offset=".3" stop-color="#c9a54a"/><stop offset=".5" stop-color="#fbeec2"/>
+ <stop offset=".7" stop-color="#c9a54a"/><stop offset="1" stop-color="#7a5c1c"/></linearGradient>
+<linearGradient id="shine" x1="-1" y1="0" x2="0" y2="0">
+ <stop offset="0" stop-color="#c9a54a"/><stop offset=".42" stop-color="#e6cf8f"/><stop offset=".5" stop-color="#fffaf0"/>
+ <stop offset=".58" stop-color="#e6cf8f"/><stop offset="1" stop-color="#c9a54a"/>
+ <animate attributeName="x1" values="-1;1.2;1.2" keyTimes="0;.6;1" dur="7s" repeatCount="indefinite"/>
+ <animate attributeName="x2" values="0;2.2;2.2" keyTimes="0;.6;1" dur="7s" repeatCount="indefinite"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/>
+ <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="4" result="n"/>
+ <feColorMatrix in="n" values="0 0 0 0 .3  0 0 0 0 .22  0 0 0 0 .1  0 0 0 .16 0" result="g"/><feComposite in="g" in2="SourceGraphic" operator="in" result="t"/>
+ <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="t"/></feMerge></filter><style>
+.pulse{animation:pulse 3.2s ease-in-out infinite alternate}@keyframes pulse{from{opacity:.45}to{opacity:1}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.rise{animation:rise 1.6s cubic-bezier(.2,.7,.2,1) both}@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.curtain{animation:curtain 10s ease-in-out infinite}@keyframes curtain{0%,100%{transform:scaleY(1)}40%,60%{transform:scaleY(.86)}}</style></defs>
+<rect width="1200" height="340" fill="#0b0b0c"/>
+<g class="rays" ><path class="pulse" d="M600 300 L-40.0 300.0 L-39.4 272.1Z M600 300 L-37.6 244.2 L-34.5 216.5Z M600 300 L-30.3 188.9 L-24.8 161.5Z M600 300 L-18.2 134.4 L-10.4 107.5Z M600 300 L-1.4 81.1 L8.7 55.1Z M600 300 L20.0 29.5 L32.3 4.5Z M600 300 L45.7 -20.0 L60.2 -43.9Z M600 300 L75.7 -67.1 L92.3 -89.6Z M600 300 L109.7 -111.4 L128.1 -132.4Z M600 300 L147.5 -152.5 L167.6 -171.9Z M600 300 L188.6 -190.3 L210.4 -207.7Z M600 300 L232.9 -224.3 L256.1 -239.8Z M600 300 L280.0 -254.3 L304.5 -267.7Z M600 300 L329.5 -280.0 L355.1 -291.3Z M600 300 L381.1 -301.4 L407.5 -310.4Z M600 300 L434.4 -318.2 L461.5 -324.8Z M600 300 L488.9 -330.3 L516.5 -334.5Z M600 300 L544.2 -337.6 L572.1 -339.4Z M600 300 L600.0 -340.0 L627.9 -339.4Z M600 300 L655.8 -337.6 L683.5 -334.5Z M600 300 L711.1 -330.3 L738.5 -324.8Z M600 300 L765.6 -318.2 L792.5 -310.4Z M600 300 L818.9 -301.4 L844.9 -291.3Z M600 300 L870.5 -280.0 L895.5 -267.7Z M600 300 L920.0 -254.3 L943.9 -239.8Z M600 300 L967.1 -224.3 L989.6 -207.7Z M600 300 L1011.4 -190.3 L1032.4 -171.9Z M600 300 L1052.5 -152.5 L1071.9 -132.4Z M600 300 L1090.3 -111.4 L1107.7 -89.6Z M600 300 L1124.3 -67.1 L1139.8 -43.9Z M600 300 L1154.3 -20.0 L1167.7 4.5Z M600 300 L1180.0 29.5 L1191.3 55.1Z M600 300 L1201.4 81.1 L1210.4 107.5Z M600 300 L1218.2 134.4 L1224.8 161.5Z M600 300 L1230.3 188.9 L1234.5 216.5Z M600 300 L1237.6 244.2 L1239.4 272.1Z" fill="url(#gold)" opacity="0.13"/></g>
+<rect x="20" y="20" width="1160" height="300" fill="none" stroke="url(#gold)"/>
+<path d="M20 56 V44 H32 V32 H44 V20 H56" fill="none" stroke="url(#gold)" stroke-width="1.6"/><path d="M1180 56 V44 H1168 V32 H1156 V20 H1144" fill="none" stroke="url(#gold)" stroke-width="1.6"/><path d="M20 284 V296 H32 V308 H44 V320 H56" fill="none" stroke="url(#gold)" stroke-width="1.6"/><path d="M1180 284 V296 H1168 V308 H1156 V320 H1144" fill="none" stroke="url(#gold)" stroke-width="1.6"/>
+<line x1="40" y1="300" x2="1160" y2="300" stroke="#c9a54a" stroke-width="1.4"/>
+<text x="600" y="78" text-anchor="middle" font-family="'Josefin Sans','Century Gothic','Futura','Avenir Next','Poppins','Trebuchet MS',sans-serif" font-size="13" font-weight="400" letter-spacing="9" fill="#e6cf8f" >— THANK YOU FOR ATTENDING —</text>
+<text x="600" y="186" text-anchor="middle" font-family="'Bodoni 72','Bodoni MT','Didot','Playfair Display','Libre Bodoni',Georgia,serif" font-size="110" font-weight="700" letter-spacing="0" fill="url(#shine)" font-style="italic" filter="url(#glow)">Fin.</text>
+<text x="600" y="232" text-anchor="middle" font-family="'Bodoni 72','Bodoni MT','Didot','Playfair Display','Libre Bodoni',Georgia,serif" font-size="19" font-weight="400" letter-spacing="0" fill="#e6cf8f" font-style="italic" >the next act is still being written</text>
+<text x="600" y="284" text-anchor="middle" font-family="'Josefin Sans','Century Gothic','Futura','Avenir Next','Poppins','Trebuchet MS',sans-serif" font-size="11" font-weight="400" letter-spacing="8" fill="#c9a54a" >ALWAYS BUILDING  ·  ALWAYS LEARNING</text></svg>
